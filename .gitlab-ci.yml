@@ -5,19 +5,19 @@
   - validate
 
 install:
-  image: node:20-alpine
+  image: node:26-alpine
   script:
     - npm ci
 
 test:
-  image: node:20-alpine
+  image: node:26-alpine
   needs: ["install"]
   script:
     - npm test 2>/dev/null || echo "no test script"
   allow_failure: true
 
 lint:
-  image: node:20-alpine
+  image: node:26-alpine
   needs: ["install"]
   script:
     - npx eslint . 2>/dev/null || echo "lint skipped"
