@@ -25,3 +25,11 @@ yarn-error.log*
 
 # Local artifacts
 /.rnd
+# Repo standards: secrets and IDE artifacts (CLAUDE.md)
+*.pem
+*.key
+id_rsa*
+id_ed25519*
+.idea/
+.vscode/
+
