@@ -63,9 +63,9 @@ We are aware of the following accessibility barriers:
 
 ## Testing Methodology
 
-We test accessibility using:
+How accessibility is checked:
 
-1. **Automated**: axe-core, Lighthouse, WAVE
+1. **Automated**: none in CI yet. This repository holds Cypress end-to-end tests for an external site and ships no user interface of its own.
 2. **Manual**: Keyboard-only navigation, screen reader testing
 3. **User Testing**: With disability community members (periodic)
 
@@ -73,7 +73,7 @@ We test accessibility using:
 
 If you encounter an accessibility barrier:
 
-1. **GitHub Issue**: Use the [issue template](https://github.com/RasimAghayev/QA-KB-task/issues/new?template=bug.md) with label `accessibility`
+1. **GitHub Issue**: Use the [issue template](https://github.com/RasimAghayev/QA-KB-task/issues/new?template=bug_report.yml) with label `accessibility`
 2. **Email**: accessibility@rasimaghayev.com
 
 Please include:
